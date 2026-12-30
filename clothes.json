@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Eclipse Tee",
+    "kind": "tee",
+    "front": "clothes/eclipse-front.webp",
+    "back": "clothes/eclipse-back.webp"
+  },
+  {
+    "name": "Passion Tee",
+    "kind": "tee",
+    "front": "clothes/passion-front.webp",
+    "back": "clothes/passion-back.webp"
+  },
+  {
+    "name": "Raven Tee",
+    "kind": "tee",
+    "front": "clothes/raven-front.webp",
+    "back": "clothes/raven-back.webp"
+  },
+  {
+    "name": "Afterglow Tee",
+    "kind": "tee",
+    "front": "clothes/afterglow-front.webp",
+    "back": "clothes/afterglow-back.webp"
+  },
+  {
+    "name": "Griffin Hoodie",
+    "kind": "hoodie",
+    "front": "clothes/griffin-hoodie-front.webp",
+    "back": "clothes/griffin-hoodie-back.webp"
+  },
+  {
+    "name": "Excalibur Zip",
+    "kind": "zip",
+    "front": "clothes/excalibur-zip-front.webp",
+    "back": "clothes/excalibur-zip-back.webp"
+  },
+  {
+    "name": "Black Knight Tank",
+    "kind": "tank",
+    "front": "clothes/black-knight-tank-front.webp",
+    "back": "clothes/black-knight-tank-back.webp"
+  },
+  {
+    "name": "Schiavona Tank",
+    "kind": "tank",
+    "front": "clothes/schiavona-tank-front.webp",
+    "back": "clothes/schiavona-tank-back.webp"
+  },
+  {
+    "name": "Torment Sweats",
+    "kind": "sweats",
+    "front": "clothes/torment-sweats-front.webp",
+    "back": "clothes/torment-sweats-back.webp"
+  }
+]
